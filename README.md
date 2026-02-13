@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Olá, eu sou Thiago Bueno
 
-<!--
-**thiagobueno-dev/thiagobueno-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas  
+🐍 Focado em Backend com Python  
+📚 Atualmente estudando Lógica de Programação e Banco de Dados  
+🚀 Construindo projetos reais para me tornar desenvolvedor profissional  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tecnologias em aprendizado
+- Python
+- Git e GitHub
+- Banco de Dados
+- Lógica de Programação
+
+---
+
+## 📌 Objetivo
+Conquistar minha primeira oportunidade como desenvolvedor e evoluir constantemente na área de tecnologia.
+Atualizando README do perfil
+
+
